@@ -6,4 +6,4 @@ You can read more about IBAdmin in the [following blog](http://bacula.com.pl/cat
 1. What is IBAdmin
 1. Installation procedure
 1. Running GUI
-1. Initial configuration
+1. [[Initial configuration|Initial configuration]]
