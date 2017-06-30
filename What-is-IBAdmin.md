@@ -3,7 +3,7 @@
 
 IBAdmin is a new [Bacula Enterprise](http://www.bacula.com.pl/) administration GUI dedicated to [Inteos Backup](http://inteosbackup.pl) users. But currently as a general purpose tool it can be used by any BEE enthusiasts.
 
-## Main functionalities
+## Main functionality
 ### Jobs
 * Any Bacula Enterprise Job management - start, stop, cancel, delete
 * View Job log with data location and saved files

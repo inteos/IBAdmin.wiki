@@ -1,15 +1,17 @@
 # Requirements
 Before you install IBAdmin you have to met a following requirements:
 1. **Python** - 2.7.x 
-* Python 3.x not tested
-2. pip and virtualenv - recommended
+1. pip and virtualenv - recommended
 1. **Django** - 1.10
 1. Apache2 with **mod_wsgi**
 1. **Bacula Enterprise 8.x** 
-* Bacula Community could require changes to the IBAdmin code and you can submit some patches 
-6. any **Linux** distribution (prepared and tested on RHEL/Centos Debian/Ubuntu) with **systemd** as a main system management component
-* without _systemd_ you can't manage system daemons and its logs directly from application and this part of ibadmin won't work
-7. **sudo**
+1. any **Linux** distribution (prepared and tested on RHEL/Centos Debian/Ubuntu) with **systemd** as a main system management component
+1. **sudo**
+
+_Remarks:_
+* Python 3.x not tested
+* Bacula Community could require changes to the IBAdmin code and you can submit some patches if you wish
+* Without _systemd_ you can't manage system daemons and its logs directly from application and this part of ibadmin won't work
 
 # Clean Installation:
 ### WARNING! This procedure is for full clean system installation only. If you have any backups, go straight to Custom/Manual chapter, please.
