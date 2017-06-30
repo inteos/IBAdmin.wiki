@@ -56,4 +56,13 @@ IBAdmin is a new [Bacula Enterprise](http://www.bacula.com.pl/) administration G
 * Default charts shows a historical statistics for every parameter
 * You can enable online (live) statistics for a last hour time range on every statistics which will update a chart every minute - the same as ibadstatd collector does
 ### IBAdmin GUI interface
-*
+* IBAdmin application highly uses Bootstrap and jQuery for building a dynamic and responsive interface available on any device - yes it is working on your smartphone without a problem
+* All valuable data about your system are updated dynamically on any page without reload or needs to use refresh button
+* All automatic data display updates are done once a minute - you can force an update in most cases with refresh button
+### Background tasks
+* Some time consuming tasks like deleting a Backup client which has defined a lot of jobs and much more jobs history are performed by a dedicated background task manager - ibadtasks
+* You can track background task progress on the main page where you have initiated the task or you can go to other pages letting a task to complete (as you can guess) in background
+* You can list all running and finished tasks in Tasks menu
+* You can verify a status of background task for any error at background task log
+# Architecture and Design concepts
+* 
