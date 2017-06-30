@@ -18,7 +18,7 @@ The best way is to place IBAdmin code into **/opt/ibadmin** directory and run:
 ```
 /opt/ibadmin/utils/platform/[deb,rpms]/installenv.sh
 ```
-as root, where **deb** directory is for Debian/Ubuntu and rpms is for RHEL/Centos systems. Using different base directory (/opt/ibadmin) is not recommended.
+as root, where **deb** directory is for Debian/Ubuntu and **rpms** is for RHEL/Centos systems. Using different base directory (/opt/ibadmin) is not recommended.
 
 The script will install required packages, create Bacula Enterprise catalog database and populate it with required tables (bacula and ibadmin) and copies system configuration files to appropriate places (like sudoers, apache config, etc.).
 
