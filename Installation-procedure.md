@@ -90,7 +90,7 @@ chown bacula:bacula /opt/bacula/bsr/
 mkdir -p /opt/bacula/working/bkp
 chown bacula:bacula /opt/bacula/working/bkp
 ```
-9. Add permissions for user on apache is running to allow initial configuration, Bacula management and view logs:
+9. Add permissions for user on apache is running (for rhel/centos it is apache, for debian/ubuntu it is www-data) to allow initial configuration, Bacula management and view logs, i.e.:
 * Make a backup of bacula-*.conf files as it will be replaced by IBAdmin during initial configuration.
 ```
 chown bacula:bacula /opt/bacula/etc/bacula-dir.conf /opt/bacula/etc/bacula-fd.conf /opt/bacula/etc/bacula-sd.conf /opt/bacula/etc/bconsole.conf
