@@ -8,7 +8,7 @@ The main design concept for IBAdmin application was simplicity. Let's make a bac
 
 IBAdmin takes all the best from Bacula Enterprise and gives a user a simple and clean interface hiding all required technical details in the application procedures. So a user can focus on the work and not on the study of the huge documentation just to make a simple system backup. All concepts and procedures implemented at IBAdmin are based on multiyear knowledge and experience gathered during multiple Bacula deployments on small, medium and huge implementations.
 
-### IBAdmin vs pure Bacula differences
+## IBAdmin vs pure Bacula differences
 | **IBAdmin** | **Bacula** |
 |-------------|------------|
 |stores all configuration data in database|stores config in simple text files|
@@ -18,3 +18,15 @@ IBAdmin takes all the best from Bacula Enterprise and gives a user a simple and 
 |every password stored in database is encrypted|plain text files equals plaintext passwords!|
 |DR replication require single database replication|DR replication require additional configuration files replication|
 
+## Configuration management
+Unlike other Bacula Enterprise GUI applications (especially BWeb) configuration management is handled by IBAdmin only. You can't make a configuration change outside application (unless you know how to do it in raw sql and this is not an easy task). Every configuration change is applied immediately after you click a Save button. There is no need to commit and reload your Director after all. The only exception to this rule is File Daemon and Storage Daemon configuration change where you have to manually restart particular daemon. This is a Bacula Enterprise limitation and not IBAdmin one.
+
+Up to day there is no legacy (pure Bacula config files) configuration import module. It is very hard to write one especially that there are a dozen Bacula configuration concepts in the wild. Trying to support all imagination limited configurations is almost impossible task. So we even do not have a plans for this kind of functionality.
+But there is a plan for export/import of IBAdmin configuration for easy system migration.
+
+### Job configuration concept
+When you configure a Job in Bacula (or BWeb) you need to first design and configure a following components: Schedule, Fileset and Pool (I assume that you've already configured a backup client). You can share already defined components but in most cases they do not fit in 100% in your needs for a currently configured Job. This means you need to configure a new Fileset/Schedule/Pool first and then use it in your backup Job. In most cases when you plan to use already defined component you did not remember what is the component exact configuration which forces you to verify it in the mean time. In our opinion it is not a best experience you can get from GUI application.
+
+IBAdmin resign from a separate Fileset/Schedule/Pool definitions and configuration. No Job shares these components, so every Job has its own. Changing configuration of the single Job has no impact on others.
+
+ 
