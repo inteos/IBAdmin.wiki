@@ -29,4 +29,6 @@ When you configure a Job in Bacula (or BWeb) you need to first design and config
 
 IBAdmin resign from a separate Fileset/Schedule/Pool definitions and configuration. No Job shares these components, so every Job has its own. Changing configuration of the single Job has no impact on others.
 
- 
+IBAdmin introduces a Backup Job types, i.e. Files Backup Job or Catalog Backup Job. You can select Job type during creation (in Community release there is a Files Backup Job only). Choosing job type allows IBAdmin to handle a dedicated pages for a particular backup job type and limit some user interactions. In Bacula you need to have a dedicated Restore job unless you won't make any restores. It is a very important configuration resource you cannot delete or execute directly. IBAdmin knows that, so you are limited to Job Info page only for Restore Job. No Run, Delete or Edit operations available. On the other hand Admin Job could be started but not deleted or edited.
+
+When you add a New Backup Client in IBAdmin you will have a four options: Standalone, Cluster node, Cluster service and Alias. This introduces a Backup Client types to IBAdmin too. Additionally when you create a Backup Client you need to select OS type for this client. All this requirements helps Backup Client configuration management.  
