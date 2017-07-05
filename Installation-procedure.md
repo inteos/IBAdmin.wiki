@@ -7,7 +7,7 @@ Before you install IBAdmin you have to met a following requirements:
 1. **Bacula Enterprise 8.x** 
 1. any **Linux** distribution (prepared and tested on RHEL/Centos Debian/Ubuntu) with **systemd** as a main system management component
 1. **sudo**
-1. PostgreSQL database for catalog
+1. **PostgreSQL** database for catalog
 
 _Remarks:_
 * Python 3.x not tested
