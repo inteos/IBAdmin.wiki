@@ -8,17 +8,18 @@ To define a new backup client you should select _Clients_ -> _New client_ at the
 
 Then you can define a four types of backup clients:
 1. [Standalone](#Standalone)
-1. [Cluster node](#Cluster node)
-1. Cluster service - a backup client for cluster service (uses a clients from cluster nodes)
-1. Alias - a virtual backup client which points to a standalone or cluster node client
+1. [Cluster node](#Node)
+1. [Cluster service[(#Service)
+1. [Alias](#Alias) - a virtual backup client which points to a standalone or cluster node client
 
 ### <a name="Standalone"></a>Standalone
 This is a standard Bacula backup client (File Daemon) working in a standalone server. To define a new backup client you have to input its name which should be unique in the system (you will get an error if it is not), description (_optional_), address which could be an IP or DNS name (if application cannot resolve DNS name you cannot add this client), select a server OS from a list and optionally check for creating a default backup Job for this client.
 
-### <a name="Cluster node"></a>Cluster node
+### <a name="Node"></a>Cluster node
 This is a Bacula backup client which is installed on cluster node. You should add all nodes of your cluster to avoid any problems. All cluster node clients share the same access credentials allowing a Cluster service client to access any of the cluster node backup agents. It will simplify the cluster operations.
+To define a new cluster node backup client you have to input its name which should be unique in the system (you will get an error if it is not), description (_optional_), address which could be an IP or DNS name (if application cannot resolve DNS name you cannot add this client), select a server OS from a list, define a new cluster name or select an existing cluster name from the list. Then optionally check for creating a default backup Job for this client.
 
-### <a name="Cluster service"></a>Cluster service
-  
+### <a name="Service"></a>Cluster service
+This is a backup client for cluster services which uses a clients from cluster nodes for backup/restore operations.
 
-
+### <a name="Alias"></a>Alias
