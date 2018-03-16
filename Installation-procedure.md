@@ -5,14 +5,16 @@ Before you install IBAdmin you have to met a following requirements:
 1. **Django** - 1.10
 1. Apache2 with **mod_wsgi**
 1. **Bacula Enterprise 8.x** 
-1. any **Linux** distribution (prepared and tested on RHEL/Centos Debian/Ubuntu) with **systemd** as a main system management component
+1. any **Linux** distribution (prepared and tested on RHEL/Centos Debian/Ubuntu) with **systemd** as a main system 
+management component
 1. **sudo**
 1. **PostgreSQL** database for catalog
 
 _Remarks:_
 * Python 3.x not tested
 * Bacula Community could require changes to the IBAdmin code and you can submit some patches if you wish
-* Without _systemd_ you can't manage system daemons and its logs directly from application and this part of ibadmin won't work
+* Without _systemd_ you can't manage system daemons and its logs directly from application and this part of ibadmin 
+won't work
 * IBAdmin was developed and test against PGSQL only
 
 # Clean Installation:
@@ -22,22 +24,31 @@ The best way is to place IBAdmin code into `/opt/ibadmin` directory and run:
 ```
 /opt/ibadmin/utils/platform/[deb,rpms]/installenv.sh
 ```
-as root, where **deb** directory is for Debian/Ubuntu and **rpms** is for RHEL/Centos systems. Using different base directory (`/opt/ibadmin`) is not recommended.
+as root, where **deb** directory is for Debian/Ubuntu and **rpms** is for RHEL/Centos systems. Using different base 
+directory (`/opt/ibadmin`) is not recommended.
 
-The script will install required packages, create Bacula Enterprise catalog database and populate it with required tables (bacula and ibadmin) and copies system configuration files to appropriate places (like sudoers, apache config, etc.).
+The script will install required packages, create Bacula Enterprise catalog database and populate it with required 
+tables (bacula and ibadmin) and copies system configuration files to appropriate places (like sudoers, apache config, etc.).
 
-The script will drop your existing bacula catalog database because it is designed for very clean environment. So, please be warned! If scared go straight to Custom/Manual chapter, please.
+The script will drop your existing bacula catalog database because it is designed for very clean environment. So, please 
+be warned! If scared go straight to Custom/Manual chapter, please.
 
 Disable SELinux - IBAdmin wont work with it currently, feel free to supply ibadmin dedicated selinux profile. Thanks!
 
-If installenv.sh finish without errors you should have a working IBAdmin application ready for initial configuration at `http://<your_server_address/`
+If installenv.sh finish without errors you should have a working IBAdmin application ready for initial configuration 
+at `http://<your_server_address/`
 
 Go to this address and make an initial system configuration.
 
 # Custom/Manual installation:
-Custom and manual installation is recommended for advanced users only! And for users who already have a working system and wants to preserve existing backups. In this case you need to know and understand what is a main difference between pure Bacula Enterprise configuration files and IBAdmin configuration.
+Custom and manual installation is recommended for advanced users only! And for users who already have a working system 
+and wants to preserve existing backups. In this case you need to know and understand what is a main difference between 
+pure Bacula Enterprise configuration files and IBAdmin configuration.
 
-As for a clean installation you need to place IBAdmin code into `/opt/ibadmin` directory. Then you need to proceed a following steps where some are required and some could be optional. You need to make almost all required steps as system admin - root. In this case I show you all commands below without su or sudo. If you have a problem with it make a clean install.
+As for a clean installation you need to place IBAdmin code into `/opt/ibadmin` directory. Then you need to proceed a 
+following steps where some are required and some could be optional. You need to make almost all required steps as system 
+admin - root. In this case I show you all commands below without su or sudo. If you have a problem with it make a clean 
+install.
 
 1. Install required packages, i.e.:
 ```
@@ -64,7 +75,8 @@ DATABASES = {
     }
 }
 ```
-4. Create a Python `virtualenv` for IBAdmin application - this step is optional if you can met ibadmin python dependences like python-crypto or django itself in system wide configuration
+4. Create a Python `virtualenv` for IBAdmin application - this step is optional if you can met ibadmin python 
+dependences like python-crypto or django itself in system wide configuration
 ```
 virtualenv --system-site-packages /opt/ibadengine
 ```
@@ -94,7 +106,8 @@ chown bacula:bacula /opt/bacula/bsr/
 mkdir -p /opt/bacula/working/bkp
 chown bacula:bacula /opt/bacula/working/bkp
 ```
-9. Add permissions for user on apache is running (for rhel/centos it is apache, for debian/ubuntu it is www-data) to allow initial configuration, Bacula management and view logs, i.e.:
+9. Add permissions for user on apache is running (for rhel/centos it is apache, for debian/ubuntu it is www-data) to 
+allow an initial configuration, Bacula management and view logs, i.e.:
 * Make a backup of `bacula-*.conf` files as it will be replaced by IBAdmin during initial configuration.
 ```
 chown bacula:bacula /opt/bacula/etc/bacula-dir.conf /opt/bacula/etc/bacula-fd.conf /opt/bacula/etc/bacula-sd.conf /opt/bacula/etc/bconsole.conf
@@ -111,12 +124,14 @@ systemctl enable bacula-sd
 systemctl enable bacula-fd
 ```
 11. Disable SELinux - IBAdmin wont work with it currently, feel free to supply ibadmin dedicated selinux profile. Thanks!
-12. Open http port (or other if you changed it in `ibadmin.conf/apache` configuration) for IBAdmin application with your favourite tools, i.e. 
+12. Open http port (or other if you changed it in `ibadmin.conf/apache` configuration) for IBAdmin application with your 
+favourite tools, i.e. 
 ```
 firewall-cmd --zone=public --permanent --add-service=http
 firewall-cmd --reload
 ```
 
-And finally you should have a working IBAdmin application ready for initial configuration at `http://<your_server_address/` (or different url if you changed it in `ibadmin.conf/apache` configuration).
+And finally you should have a working IBAdmin application ready for initial configuration at `http://<your_server_address/` 
+(or different url if you changed it in `ibadmin.conf/apache` configuration).
 
 Go to this address and make an initial system configuration.
