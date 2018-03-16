@@ -1,0 +1,24 @@
+# IBAdmin
+![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
+
+# Defining a new backup Client
+To define a new backup client you should select _Clients_ -> _New client_ at the left sidebar.
+
+![New clients](http://bacula.com.pl/images/ibadmin/ibadmin49.png)
+
+Then you can define a four types of backup clients:
+1. [Standalone](#Standalone)
+1. [Cluster node](#Cluster node)
+1. Cluster service - a backup client for cluster service (uses a clients from cluster nodes)
+1. Alias - a virtual backup client which points to a standalone or cluster node client
+
+### <a name="Standalone"></a>Standalone
+This is a standard Bacula backup client (File Daemon) working in a standalone server. To define a new backup client you have to input its name which should be unique in the system (you will get an error if it is not), description (_optional_), address which could be an IP or DNS name (if application cannot resolve DNS name you cannot add this client), select a server OS from a list and optionally check for creating a default backup Job for this client.
+
+### <a name="Cluster node"></a>Cluster node
+This is a Bacula backup client which is installed on cluster node. You should add all nodes of your cluster to avoid any problems. All cluster node clients share the same access credentials allowing a Cluster service client to access any of the cluster node backup agents. It will simplify the cluster operations.
+
+### <a name="Cluster service"></a>Cluster service
+  
+
+
