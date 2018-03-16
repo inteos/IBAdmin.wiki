@@ -25,7 +25,7 @@ Up to day there is no legacy (pure Bacula config files) configuration import mod
 But there is a plan for export/import of IBAdmin configuration for easy system migration.
 
 ### Job configuration concept
-When you configure a Job in Bacula (or BWeb) you need to first design and configure a following components: Schedule, Fileset and Pool (I assume that you've already configured a backup client). You can share already defined components but in most cases they do not fit in 100% in your needs for a currently configured Job. This means you need to configure a new Fileset/Schedule/Pool first and then use it in your backup Job. In most cases when you plan to use already defined component you did not remember what is the component exact configuration which forces you to verify it in the mean time. In our opinion it is not a best experience you can get from GUI application.
+When you configure a Job in Bacula (or BWeb) you need to first design and configure a following components: Schedule, Fileset and Pool (I assume that you've already configured a backup client). You can share already defined resources but in most cases they do not fit at 100% in your needs for a currently configured Job. This means you need to configure a new Fileset/Schedule/Pool first and then use it in your backup Job. In most cases when you plan to use already defined component you did not remember what is the exact configuration of resources  which forces you to verify it in the mean time. In our opinion it is not a best experience you can get from GUI application.
 
 IBAdmin resign from a separate Fileset/Schedule/Pool definitions and configuration. No Job shares these components, so every Job has its own. Changing configuration of the single Job has no impact on others.
 
