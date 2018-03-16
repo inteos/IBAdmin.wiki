@@ -25,3 +25,4 @@ This is a backup client for cluster services which uses a clients from cluster n
 ### <a name="Alias"></a>Alias
 This is a virtual backup client which points to a standalone or cluster node client. To define a new alias backup client you have to input its name which should be unique in the system (you will get an error if it is not), description (_optional_), select an existing backup client (which could be a standalone or cluster node client) from a list and optionally check for creating a default backup Job for this client.
 
+When you will be ready you should +Add the client to your configuration or Cancel the operation.
