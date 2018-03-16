@@ -10,7 +10,7 @@ Then you can define a four types of backup clients:
 1. [Standalone](#Standalone)
 1. [Cluster node](#Node)
 1. [Cluster service[(#Service)
-1. [Alias](#Alias) - a virtual backup client which points to a standalone or cluster node client
+1. [Alias](#Alias)
 
 ### <a name="Standalone"></a>Standalone
 This is a standard Bacula backup client (File Daemon) working in a standalone server. To define a new backup client you have to input its name which should be unique in the system (you will get an error if it is not), description (_optional_), address which could be an IP or DNS name (if application cannot resolve DNS name you cannot add this client), select a server OS from a list and optionally check for creating a default backup Job for this client.
@@ -23,3 +23,4 @@ To define a new cluster node backup client you have to input its name which shou
 This is a backup client for cluster services which uses a clients from cluster nodes for backup/restore operations.
 
 ### <a name="Alias"></a>Alias
+This is a virtual backup client which points to a standalone or cluster node client.
