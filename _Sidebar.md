@@ -1,0 +1,6 @@
+[[Home]]
+1. [[What is IBAdmin]]
+1. [[Architecture and Design]]
+1. [[Installation procedure|Installation-procedure]]
+1. [[Running GUI|Running GUI]]
+1. [[Initial configuration|Initial configuration]]
