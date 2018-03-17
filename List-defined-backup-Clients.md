@@ -6,6 +6,6 @@ When you select _Clients_ -> _List_ at the left sidebar you will get a list of c
 You will get an information about Client name, Client address, Description, OS, Cluster name (if applied) and 
 backup client current status (online or offline).
 
-At this point you can directly manage your backup clients where you can display detailed information about a 
-selected backup client, goes straight to restore of the selected backup client, edit and delete a selected backup 
+At this point you can directly manage your backup clients where you can display detailed Information about a 
+selected backup client, goes straight to Restore of the selected backup client, Edit and Delete a selected backup 
 client.
