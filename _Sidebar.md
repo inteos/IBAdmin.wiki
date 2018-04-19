@@ -4,3 +4,4 @@
 1. [[Installation procedure|Installation-procedure]]
 1. [[Running GUI]]
 1. [[Initial configuration]]
+1. [[Backup Statistics]]
