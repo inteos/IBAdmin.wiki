@@ -28,42 +28,42 @@ The IBAdmin has its own backup system statistics collector daemon: ibadstatd.py 
 |20|bacula.volumes.available|Number|Number of all available volumes|
 |21|bacula.volumes.bytes|Bytes|Sum size of all volumes written|
 |22|bacula.volumes.error|Number|Number of Error volumes|
-|23|bacula.volumes.full|			Number|		Number of Full volumes
-|24|bacula.volumes.used|			Number|		Number of Used volumes
-|25|catalog.files.size|			Bytes|		The size of the file table in catalog
-|26|catalog.log.size|			Bytes|		The size of the log table in catalog
-|27|catalog.size|			Bytes|		The size of the whole catalog database
-|28|catalog.stats.size|			Bytes|		The size of the stats table in catalog
-|29|system.cpu.loadavg.15m|			Number|		CPU load average in 15 min
-|30|system.cpu.loadavg.1m|			Number|		CPU load average in 1 min
-|31|system.cpu.loadavg.5m|			Number|		CPU load average in 5 min
-|32|system.cpu.util|			Procent|		CPU overall utilization
-|33|system.cpu.util.iowait|		Percent		CPU utilization in I/O Wait
-|34|system.cpu.util.system|		Procent		CPU utilization in System mode
-|35|system.cpu.util.user|		Procent		CPU utilization in User mode
-|36|system.disk.centos-root.iops|		Number/S		Disk dm-0 number of I/O requests per second
-|37|system.disk.centos-root.readps|		Bytes/S		Disk dm-0 number of reads per second
-|38|system.disk.centos-root.writeps|		Bytes/S		Disk dm-0 number of writes per second
-|39|system.fs./.inode.available|	Number		Filesystem / available inodes for user
-|40|system.fs./.inode.free|	Number		Filesystem / free inodes
-|41|system.fs./.inode.total|	Number		Filesystem / number of inodes
-|42|system.fs./.size.available|	Bytes		Filesystem / on device /dev/mapper/centos-root available space for user
-|43|system.fs./.size.free|	Bytes		Filesystem / on device /dev/mapper/centos-root free space
-|44|system.fs./.size.total|	Bytes		Filesystem / on device /dev/mapper/centos-root total size
-|45|system.mem.active|			Bytes		The total amount of buffer or page cache memory that is in active use
-|46|system.mem.buffers|			Bytes		The amount of physical RAM used for file buffers
-|47|system|			Bytes	system.mem.cached	The amount of physical RAM used as cache memory
-|48|system|			Bytes	system.mem.dirty	The total amount of memory waiting to be written back to the disk
-|49|system|			Bytes	system.mem.free	The amount of physical RAM left unused by the system
-|50|system|			Bytes	system.mem.inactive	The total amount of buffer or page cache memory that are free and available
-|51|system|			Bytes	system.mem.shmem	The amount of physical RAM shared in processes
-|52|system|			Bytes	system.mem.total	Total amount of physical RAM
-|53|system|		Bytes	system.mem.vm.total	The total amount of memory of total allocated virtual address space
-|54|system|		Bytes	system.mem.vm.used	The total amount of memory of used virtual address space
-|55|system|			Bytes	system.mem.used	The total amount of memory used
-|56|system|			Procent	system.mem.util	The total memory utilisation
-|57|system|		Bytes/S	system.net.eth0.rxps	Network interface eth0 receive bytes per second
-|58|system|		Bytes/S	system.net.eth0.txps	Disk eth0 number of reads per second
-|59|system|			Bytes	system.swap.cached	The amount of swap, in kilobytes, used as cache memory
-|60|system|			Bytes	system.swap.free	The total amount of swap free
-|61|system|			Bytes	system.swap.total	The total amount of swap available|
+|23|bacula.volumes.full|Number|		Number of Full volumes
+|24|bacula.volumes.used|Number|		Number of Used volumes
+|25|catalog.files.size|Bytes|		The size of the file table in catalog
+|26|catalog.log.size|Bytes|		The size of the log table in catalog
+|27|catalog.size|Bytes|		The size of the whole catalog database
+|28|catalog.stats.size|Bytes|		The size of the stats table in catalog
+|29|system.cpu.loadavg.15m|Number|		CPU load average in 15 min
+|30|system.cpu.loadavg.1m|Number|		CPU load average in 1 min
+|31|system.cpu.loadavg.5m|Number|		CPU load average in 5 min
+|32|system.cpu.util|Procent|		CPU overall utilization
+|33|system.cpu.util.iowait|Percent|		CPU utilization in I/O Wait
+|34|system.cpu.util.system|Procent|		CPU utilization in System mode
+|35|system.cpu.util.user|Procent|		CPU utilization in User mode
+|36|system.disk.centos-root.iops|Number/S|		Disk dm-0 number of I/O requests per second
+|37|system.disk.centos-root.readps|Bytes/S|		Disk dm-0 number of reads per second
+|38|system.disk.centos-root.writeps|Bytes/S|		Disk dm-0 number of writes per second
+|39|system.fs./.inode.available|Number|		Filesystem / available inodes for user
+|40|system.fs./.inode.free|Number	|	Filesystem / free inodes
+|41|system.fs./.inode.total|Number	|	Filesystem / number of inodes
+|42|system.fs./.size.available|Bytes	|	Filesystem / on device /dev/mapper/centos-root available space for user|
+|43|system.fs./.size.free|Bytes	|	Filesystem / on device /dev/mapper/centos-root free space
+|44|system.fs./.size.total|Bytes	|	Filesystem / on device /dev/mapper/centos-root total size
+|45|system.mem.active|Bytes	|	The total amount of buffer or page cache memory that is in active use|
+|46|system.mem.buffers|Bytes	|	The amount of physical RAM used for file buffers
+|47|system.mem.cached|Bytes	|	The amount of physical RAM used as cache memory
+|48|system.mem.dirty|Bytes	|	The total amount of memory waiting to be written back to the disk|
+|49|system.mem.free|Bytes	|	The amount of physical RAM left unused by the system
+|50|system.mem.inactive|Bytes|		The total amount of buffer or page cache memory that are free and available|
+|51|system.mem.shmem|Bytes	|	The amount of physical RAM shared in processes
+|52|system.mem.total|Bytes|		Total amount of physical RAM
+|53|system.mem.vm.total|Bytes|		The total amount of memory of total allocated virtual address space|
+|54|system.mem.vm.used|Bytes	|	The total amount of memory of used virtual address space
+|55|system.mem.used|Bytes	|	The total amount of memory used
+|56|system.mem.util|Procent	|	The total memory utilisation
+|57|system.net.eth0.rxps|Bytes/S	|	Network interface eth0 receive bytes per second
+|58|system.net.eth0.txps|Bytes/S	|	Disk eth0 number of reads per second
+|59|system.swap.cached|Bytes	|	The amount of swap, in kilobytes, used as cache memory
+|60|system.swap.free|Bytes	|	The total amount of swap free
+|61|system.swap.total|Bytes	|	The total amount of swap available|
