@@ -2,7 +2,7 @@
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
 # Backup system statistics
-The IBAdmin has its own backup system statistics collector daemon: ibadstatd.py which independently collect all required statistics and store them in catalog database. You can display statistics data collected at IBAdmin: Statistics menu. 
+The IBAdmin has its own backup system statistics collector daemon: `ibadstatd.py` which independently collect all required statistics and store them in catalog database. You can display statistics data collected at IBAdmin: Statistics menu. 
 
 |LP	|Metric example		|Unit	|Description|
 | ----:| ---- | ---- | ---- |
