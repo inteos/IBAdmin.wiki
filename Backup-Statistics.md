@@ -1,3 +1,8 @@
+# IBAdmin
+![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
+
+# Backup system statistics
+The IBAdmin has its own backup system statistics collector daemon: ibadstatd.py which independently collect all required statistics and store them in catalog database. You can display statistics data collected at IBAdmin: Statistics menu. 
 
 LP	Param					Unit	Metric example	Description
 1	bacula	client	<name>	status		Status	bacula.client.debian.status	Status of bacula-fd agent service at debian
