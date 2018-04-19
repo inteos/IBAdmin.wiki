@@ -5,7 +5,7 @@
 The IBAdmin has its own backup system statistics collector daemon: ibadstatd.py which independently collect all required statistics and store them in catalog database. You can display statistics data collected at IBAdmin: Statistics menu. 
 
 |LP	|Metric example				|Unit	|Description|
-| ----:| ---- | ---- | ---- | ---- |
+| ----:| ---- | ---- | ---- |
 |1|bacula.client.debian.status|Status|Status of bacula-fd agent service at debian|
 |2|bacula|client	number			Number	bacula.client.number	Number of bacula-fd clients
 |3|bacula|daemon	bacula-dir	status		Status	bacula.daemon.bacula-dir.status	Status of bacula-dir service|
