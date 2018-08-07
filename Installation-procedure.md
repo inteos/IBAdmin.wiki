@@ -114,16 +114,24 @@ chown bacula:bacula /opt/bacula/working/bkp
 ```
 9. Add permissions for user on apache is running (for rhel/centos it is apache, for debian/ubuntu it is www-data) to 
 allow an initial configuration, Bacula management and view logs, i.e.:
-* Make a backup of `bacula-*.conf` files as it will be replaced by IBAdmin during initial configuration.
 ```
 chown bacula:bacula /opt/bacula/etc/bacula-dir.conf /opt/bacula/etc/bacula-fd.conf /opt/bacula/etc/bacula-sd.conf /opt/bacula/etc/bconsole.conf
 chmod 660 /opt/bacula/etc/bacula-dir.conf /opt/bacula/etc/bacula-fd.conf /opt/bacula/etc/bacula-sd.conf /opt/bacula/etc/bconsole.conf
 usermod -G bacula,systemd-journal apache
 ```
+* Make a backup of `bacula-*.conf` files as it will be replaced by IBAdmin during initial configuration.
 10. Enable required services and start apache
 ```
 systemctl enable httpd
 systemctl start httpd
+```
+or 
+```
+systemctl enable apache2
+systemctl start apache2
+```
+when using Debiab/Ubuntu distribution.
+```
 systemctl enable ibadstatd
 systemctl enable bacula-dir
 systemctl enable bacula-sd
