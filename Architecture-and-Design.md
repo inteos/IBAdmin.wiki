@@ -22,8 +22,7 @@ multiyear knowledge and experience gathered during multiple Bacula deployments o
 |stores all configuration data in database|stores config in simple text files|
 |generates configuration stored in database based on user requests|user needs to write configuration himself|
 |implements different kind of backup jobs|every backup job is the same|
-|every backup job has its own schedule and fileset|you can share schedule and fileset across different jobs making 
-single change to schedule or fileset to impact on multiple jobs|
+|every backup job has its own schedule and fileset|you can share schedule and fileset across different jobs making a single change to schedule or fileset to impact on multiple jobs|
 |every password stored in database is encrypted|plain text files equals plaintext passwords!|
 |DR replication require single database replication|DR replication require additional configuration files replication|
 
@@ -32,19 +31,19 @@ Unlike other Bacula Enterprise GUI applications (especially BWeb) configuration 
 You can't make a configuration change outside application (unless you know how to do it in raw sql and this is not an 
 easy task). Every configuration change is applied immediately after you click a Save button. There is no need to commit 
 and reload your Director after all. The only exception to this rule is File Daemon and Storage Daemon configuration 
-change where you have to manually restart particular daemon. This is a Bacula Enterprise limitation and not IBAdmin one.
+changes where you have to manually restart particular daemon. This is a Bacula Enterprise limitation and not IBAdmin one.
 
-Up to day there is no legacy (pure Bacula config files) configuration import module. It is very hard to write one 
-especially that there are a dozen Bacula configuration concepts in the wild. Trying to support all imagination limited 
-configurations is almost impossible task. So we even do not have a plans for this kind of functionality.
+There is no legacy (pure Bacula config files) configuration import module currently. It is a very hard to write one 
+especially that there are a dozen Bacula configuration concepts in the wild. Trying to support all 
+configurations (limited by your imagination) is an almost impossible task. So we even do not have a plans for this kind of functionality.
 But there is a plan for export/import of IBAdmin configuration for easy system migration.
 
 ### Job configuration concept
 When you configure a Job in Bacula (or BWeb) you need to first design and configure a following components: Schedule, 
-Fileset and Pool (I assume that you've already configured a backup client). You can share already defined resources but 
+Fileset and Pool (I assume that you've already configured your backup client). You can share already defined resources but 
 in most cases they do not fit at 100% in your needs for a currently configured Job. This means you need to configure a 
 new Fileset/Schedule/Pool first and then use it in your backup Job. In most cases when you plan to use already defined 
-component you did not remember what is the exact configuration of resources  which forces you to verify it in the mean 
+component you did not remember what is the exact configuration of resources which forces you to verify it in the mean 
 time. In our opinion it is not a best experience you can get from GUI application.
 
 IBAdmin resign from a separate Fileset/Schedule/Pool definitions and configuration. No Job shares these components, so 
