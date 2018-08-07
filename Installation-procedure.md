@@ -61,6 +61,12 @@ systemctl stop bacula-sd
 systemctl stop bacula-fd
 systemctl stop httpd
 ```
+or
+```
+systemctl stop apache2
+```
+if you are using Debian/Ubuntu distribution.
+
 3. Generate new or put current bacula database password into configuration file: `/opt/ibadmin/ibadmin/settings.py` like this:
 ```
 DATABASES = {
@@ -76,7 +82,7 @@ DATABASES = {
 }
 ```
 4. Create a Python `virtualenv` for IBAdmin application - this step is optional if you can met ibadmin python 
-dependences like python-crypto or django itself in system wide configuration
+dependences like python-crypto or django itself in system wide configuration.
 ```
 virtualenv --system-site-packages /opt/ibadengine
 ```
