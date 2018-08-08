@@ -67,3 +67,10 @@ The IBAdmin has its own backup system statistics collector daemon: `ibadstatd.py
 |59|system.swap.cached|Bytes|The amount of swap, in kilobytes, used as cache memory|
 |60|system.swap.free|Bytes|The total amount of swap free|
 |61|system.swap.total|Bytes|The total amount of swap available|
+
+You can tune statistics charts display with the following parameters:
+* type of chart: line, bar, area
+* chart time range
+* chart with units, an unit multiplier, i.e. Bytes/kBytes/MBytes...
+
+Every chart presents historic data only until "Live chart" option is applied. Then chart changes time range to the last hour and chart start updating every minute.
