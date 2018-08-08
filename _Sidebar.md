@@ -5,3 +5,4 @@
 1. [[Initial configuration]]
 1. [[Running GUI]]
 1. [[Backup Statistics]]
+1. [[Help system]]
