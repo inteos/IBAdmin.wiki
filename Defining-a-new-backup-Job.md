@@ -23,3 +23,5 @@ use Everyday selector to setup backup levels for all days of week.
 Your backup will be run no more then once a day at a selected backup levels (Full, Incremental or Differential) 
 for any day of month. You can disable a backup for any day you want by selecting Off level for that day. You can 
 use Everyday selector to setup backup levels for all days of month.
+
+![New Files Job](http://bacula.com.pl/images/ibadmin/ibadmin16.png)
