@@ -4,6 +4,7 @@
 # Jobs menu
 1. [[Defining a new backup Job]]
 1. [[List defined backup Jobs]]
+1. [[Detailed information about a Job]]
 1. [[List Jobs by status]]
 
 ![Jobs menu](http://bacula.com.pl/images/ibadmin/ibadmin-jobsm1.png)
