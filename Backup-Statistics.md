@@ -2,7 +2,11 @@
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
 # Backup system statistics
-The IBAdmin has its own backup system statistics collector daemon: `ibadstatd.py` which independently collect all required statistics and store them in catalog database. You can display statistics data collected at IBAdmin: Statistics menu. 
+The IBAdmin has its own backup system statistics collector daemon: `ibadstatd.py` which independently collect all required statistics and store them in catalog database. You can display statistics data collected at _IBAdmin->Statistics_ menu. 
+
+![IBAdmin Statistics](http://bacula.com.pl/images/ibadmin/ibadmin39.png)
+
+Available metrics:
 
 |LP	|Metric example		|Unit	|Description|
 | ----:| ---- | ---- | ---- |
@@ -73,4 +77,10 @@ You can tune statistics charts display with the following parameters:
 * chart time range
 * chart with units, an unit multiplier, i.e. Bytes/kBytes/MBytes...
 
+Chart time available ranges:
+
+![Chart time ranges](http://bacula.com.pl/images/ibadmin/ibadmin40.png)
+
 Every chart presents historic data only until "Live chart" option is applied. Then chart changes time range to the last hour and chart start updating every minute.
+
+![Live charts](http://bacula.com.pl/images/ibadmin/ibadmin41.png)
