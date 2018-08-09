@@ -6,3 +6,4 @@
 1. [[Running GUI]]
 1. [[Backup Statistics]]
 1. [[Help system]]
+1. [[Tasks]]
