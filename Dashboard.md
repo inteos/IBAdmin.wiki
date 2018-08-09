@@ -15,17 +15,25 @@ On the left size you have a menu sidebar which allow you to goes straight to eve
 * Storage
 * Backup
 
-# Statistics
+You can shrink or expand sidebar using three-bars icon near to IBAdmin logo.
+
+## Statistics
 This topic is described at [[Backup Statistics]] page.
 
-# Jobs
+## Jobs
 This topic is described at [[Jobs]] page.
 
-# Clients
+## Clients
 This topic is described at [[Clients]] page.
 
-# Storage
+## Storage
 This topic is described at [[Storage]] page.
 
-# Backup
+## Backup
 This topic is described at [[Backup System]] page.
+
+# Upper status bar
+The upper status bar consist of:
+* IBAdmin logo - which always points to the application homepage - Dashboard
+* three-bars icon which shrinks/expand a Sidebar
+* background tasks widget which display a running background tasks information
