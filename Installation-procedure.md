@@ -7,7 +7,7 @@ Before you install IBAdmin you have to met a following requirements:
 1. pip and virtualenv - recommended
 1. **Django** - 1.10
 1. Apache2 with **mod_wsgi**
-1. **Bacula Enterprise 8.x** 
+1. **Bacula Enterprise 8.x** or **Bacula Community 9.2.x**
 1. any **Linux** distribution (prepared and tested on RHEL/Centos Debian/Ubuntu) with **systemd** as a main system 
 management component
 1. **sudo**
@@ -15,9 +15,8 @@ management component
 
 _Remarks:_
 * Python 3.x not tested
-* Bacula Community could require changes to the IBAdmin code and you can submit some patches if you wish
-* Without _systemd_ you can't manage system daemons and its logs directly from application and this part of ibadmin 
-won't work
+* Bacula Community 9.2.x initial support was added to the current code repository
+* Without _systemd_ you can't manage system daemons and its logs directly from application and this part of ibadmin won't work
 * IBAdmin was developed and test against PGSQL only
 
 # Clean Installation:
@@ -27,14 +26,14 @@ The best way is to place IBAdmin code into `/opt/ibadmin` directory and run:
 ```
 /opt/ibadmin/utils/platform/[deb,rpms]/installenv.sh
 ```
-as root, where **deb** directory is for Debian/Ubuntu and **rpms** is for RHEL/Centos systems. Using different base 
-directory (`/opt/ibadmin`) is not recommended.
+as root, where **deb** directory is for Debian/Ubuntu and **rpms** is for RHEL/Centos systems. Using different base directory (`/opt/ibadmin`) is not recommended.
+
+* for Bacula Community users you should execute: `/opt/ibadmin/utils/platform/[deb,rpms]/installenv_bc.sh` instead.
 
 The script will install required packages, create Bacula Enterprise catalog database and populate it with required 
 tables (bacula and ibadmin) and copies system configuration files to appropriate places (like sudoers, apache config, etc.).
 
-The script will drop your existing bacula catalog database because it is designed for very clean environment. So, please 
-be warned! If scared go straight to Custom/Manual chapter, please.
+The script will drop your existing bacula catalog database because it is designed for very clean environment. So, please be warned! If scared go straight to Custom/Manual chapter, please.
 
 Disable SELinux - IBAdmin wont work with it currently, feel free to supply ibadmin dedicated selinux profile. Thanks!
 
