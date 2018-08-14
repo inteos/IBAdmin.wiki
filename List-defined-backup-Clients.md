@@ -7,7 +7,6 @@ You will get an information about Client name, Client address, Description, OS, 
 a current status (online or offline) of the backup client.
 
 At this point you can directly manage your backup clients where you can display detailed Information about a 
-selected backup client, goes straight to Restore of the selected backup client, Edit or Delete a selected backup 
-client.
+selected backup client ![info](http://bacula.com.pl/images/ibadmin/helps/ibadmin-infob1.png), goes straight to Restore ![restore](http://bacula.com.pl/images/ibadmin/helps/ibadmin-restoreb1.png) of the selected backup client, Edit ![edit](http://bacula.com.pl/images/ibadmin/helps/ibadmin-editb1.png) or Delete ![delete](http://bacula.com.pl/images/ibadmin/helps/ibadmin-deleteb1.png) a selected backup client.
 
 ![Defined Clients](http://bacula.com.pl/images/ibadmin/ibadmin48.png)
