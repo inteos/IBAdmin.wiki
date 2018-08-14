@@ -37,8 +37,9 @@ The script will drop your existing bacula catalog database because it is designe
 
 Disable SELinux - IBAdmin wont work with it currently, feel free to supply ibadmin dedicated selinux profile. Thanks!
 
-If installenv.sh finish without errors you should have a working IBAdmin application ready for initial configuration 
-at `http://<your_server_address/`
+If installenv.sh finish without errors you should have a working IBAdmin application ready for initial 
+configuration at `http://<your_server_address/`
+* for Bacula Community users you should set `BACULACOMMUNITY = True` in `/opt/ibadmin/libs/plat.py`
 
 Go to this address and make an initial system configuration.
 
