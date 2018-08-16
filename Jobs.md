@@ -1,6 +1,8 @@
 # IBAdmin
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
+[[Running GUI]]
+
 # Jobs menu
 1. [[Defining a new backup Job]]
 1. [[List defined backup Jobs]]
