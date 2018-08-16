@@ -1,6 +1,8 @@
 # IBAdmin
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
+[[Jobs]]
+
 # Defining a new backup Job
 To define a new backup job you should select _Jobs_ -> _New Job_ at the left sidebar.
 
