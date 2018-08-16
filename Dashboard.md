@@ -1,6 +1,8 @@
 # IBAdmin
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
+[[Running GUI]]
+
 # Dashboard
 Dashboard is the main home page for IBAdmin application. Here you have a generic overview on your system, how it is running and what it is doing right now.
 
