@@ -83,4 +83,4 @@ Chart time available ranges:
 
 Every chart presents historic data only until "Live chart" option is applied. Then chart changes time range to the last hour and chart start updating every minute.
 
-![Live charts](http://bacula.com.pl/images/ibadmin/ibadmin41.png)
+![Live charts](http://bacula.com.pl/images/ibadmin/ibadmin58.png)
