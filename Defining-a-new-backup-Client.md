@@ -1,6 +1,8 @@
 # IBAdmin
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
+[[Clients]]
+
 # Defining a new backup Client
 To define a new backup client you should select _Clients_ -> _New Client_ at the left sidebar.
 
