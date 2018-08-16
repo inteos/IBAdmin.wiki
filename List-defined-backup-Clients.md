@@ -1,6 +1,8 @@
 # IBAdmin
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
+[[Clients]]
+
 # List defined backup Clients
 When you select _Clients_ -> _List_ at the left sidebar you will get a list of currently defined backup Clients.
 You will get an information about Client name, Client address, Description, OS, Cluster name (if applied) and 
