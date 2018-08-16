@@ -1,6 +1,8 @@
 # IBAdmin
 ![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
 
+[[Jobs]]
+
 # List defined backup Jobs
 When you select _Jobs_ -> _List_ at the left sidebar you will get a list of currently defined backup Jobs.
 You will get an information about Job name, Job client name, Description, defined Schedule, data Retention,
