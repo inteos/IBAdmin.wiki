@@ -15,14 +15,17 @@ the existent  backup storage where your backup will be saved, select the existen
 Now you should define what Files to backup and what files Exclude from backup. And finally you should input a 
 backup schedule where you define a backup start time and select from three kind of backup cycles:
 * **Backup Cycle during Day**
-- Your backup will be run every selected period of time from every 1 hour (24 backups a day) up to every 24 hours
+
+Your backup will be run every selected period of time from every 1 hour (24 backups a day) up to every 24 hours
 (1 backup a day) at a selected backup level (Full, Incremental or Differential).
 * **Backup Cycle during Week**
-- Your backup will be run no more then once a day at a selected backup levels (Full, Incremental or Differential) 
+
+Your backup will be run no more then once a day at a selected backup levels (Full, Incremental or Differential) 
 for any day of week. You can disable a backup for any day you want by selecting Off level for that day. You can 
 use Everyday selector to setup backup levels for all days of week.
 * **Backup Cycle during Month**
-- Your backup will be run no more then once a day at a selected backup levels (Full, Incremental or Differential) 
+
+Your backup will be run no more then once a day at a selected backup levels (Full, Incremental or Differential) 
 for any day of month. You can disable a backup for any day you want by selecting Off level for that day. You can 
 use Everyday selector to setup backup levels for all days of month.
 
