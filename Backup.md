@@ -3,7 +3,7 @@
 
 [[Running GUI]]
 
-# Storage menu
+# Backup menu
 1. [[Configuration]]
 1. [[Daemons]]
 1. [[Messages]]
