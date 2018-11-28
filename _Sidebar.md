@@ -8,6 +8,7 @@
    1. [[Clients]]
    1. [[Jobs]]
    1. [[Storage]]
+   1. [[Backup]]
 1. [[Backup Statistics]]
 1. [[Help system]]
 1. [[Tasks]]
