@@ -133,7 +133,7 @@ or
 systemctl enable apache2
 systemctl start apache2
 ```
-when using Debiab/Ubuntu distribution.
+when using Debian/Ubuntu distribution.
 ```
 systemctl enable ibadstatd
 systemctl enable bacula-dir
