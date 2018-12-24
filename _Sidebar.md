@@ -2,6 +2,7 @@
 1. [[What is IBAdmin]]
 1. [[Architecture and Design]]
 1. [[Installation procedure|Installation-procedure]]
+1. [[Upgrade procedure|Upgrade-procedure]]
 1. [[Initial configuration]]
 1. [[Running GUI]]
    1. [[Dashboard]]
