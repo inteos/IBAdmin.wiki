@@ -45,10 +45,16 @@ mv IBAdmin-Community.2018.2 /opt/ibadmin
 ```
 source /opt/ibadengine/bin/activate
 ```
+- first upgrade IBADEngine virtualenv with the following command
+```
+pip install --upgrade -r /opt/ibadmin/requirements.txt
+```
 - then apply migrations
 ```
-cd /opt/ibadmin
-./manage.py migrate
+/opt/ibadmin/manage.py migrate
+```
+- it should output something like this
+```
 Operations to perform:
   Apply all migrations: admin, auth, clients, config, contenttypes, dashboard, departments, jobs, roles, sessions, stats, storages, tasks, users, virtual
 Running migrations:
