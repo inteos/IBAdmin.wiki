@@ -4,5 +4,5 @@
 [[Running GUI]]
 
 # Backup menu
-1. [[Add User]]
-1. [[List]]
+1. [[Defining a new User]]
+1. [[List defined users]]
