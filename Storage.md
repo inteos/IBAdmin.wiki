@@ -3,6 +3,9 @@
 
 [[Running GUI]]
 
+# Storage
+Storage in IBAdmin represents the Bacula Storage Daemon and Bacula Director Storage resources as a single configuration management entity. IBAdmin support a different types of backup Storage and allow for easy configuration. Check [[Defining a new backup Storage]] for details.
+
 # Storage menu
 1. [[Defining a new backup Storage]]
 1. [[List defined backup Storages]]
