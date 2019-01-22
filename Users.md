@@ -1,0 +1,8 @@
+# IBAdmin
+![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
+
+[[Running GUI]]
+
+# Backup menu
+1. [[Add User]]
+1. [[List]]
