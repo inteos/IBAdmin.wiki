@@ -3,6 +3,6 @@
 
 [[Running GUI]]
 
-# Backup menu
+# Departments menu
 1. [[Defining a new Department]]
 1. [[List defined Departments]]
