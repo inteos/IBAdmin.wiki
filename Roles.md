@@ -3,6 +3,6 @@
 
 [[Running GUI]]
 
-# Backup menu
+# Roles menu
 1. [[Defining a new Role]]
 1. [[List defined Roles]]
