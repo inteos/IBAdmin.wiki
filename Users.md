@@ -3,6 +3,6 @@
 
 [[Running GUI]]
 
-# Backup menu
+# Users menu
 1. [[Defining a new User]]
 1. [[List defined users]]
