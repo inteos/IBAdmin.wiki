@@ -4,5 +4,5 @@
 [[Running GUI]]
 
 # Backup menu
-1. [[Add Department]]
-1. [[List]]
+1. [[Defining a new Department]]
+1. [[List defined Departments]]
