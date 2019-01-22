@@ -4,5 +4,5 @@
 [[Running GUI]]
 
 # Backup menu
-1. [[Add Role]]
-1. [[List]]
+1. [[Defining a new Role]]
+1. [[List defined Roles]]
