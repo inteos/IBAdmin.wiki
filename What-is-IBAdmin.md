@@ -3,7 +3,7 @@
 
 IBAdmin is a new [Bacula Enterprise](http://www.bacula.com.pl/) administration GUI dedicated to 
 [Inteos Backup](http://inteosbackup.pl) users. But currently as a general purpose tool it can be used by any BEE enthusiasts.
-* Bacula Community 9.2.x support was added to the latest code available in git repository
+* Bacula Community 9.2.x support was officially added in version Community.2019.01
 
 ## Main functionality
 ### Jobs
