@@ -4,7 +4,7 @@
 [[Running GUI]]
 
 # Job
-Job in IBAdmin is a main configuration element used for describing and execute backup and restore and to perform other activities. From execution point of view IBAdmin Job is the same as Bacula's Job. IBAdmin support a different Job types which represents a different application data backup functionalities. This includes a simple File backup, Database backup or Guest VM backup, etc. check [[Defining a new backup Job]] for details.
+Job in IBAdmin is a main configuration element used for describing and executing backup or restore and to perform other activities. From execution point of view IBAdmin Job is the same as Bacula's Job. IBAdmin support a different Job types which represents a different application data backup functionalities. This includes a simple File backup, Database backup or Guest VM backup, etc. check [[Defining a new backup Job]] for details.
 
 # Jobs menu
 1. [[Defining a new backup Job]]
