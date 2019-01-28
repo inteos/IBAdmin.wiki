@@ -152,3 +152,8 @@ And finally you should have a working IBAdmin application ready for initial conf
 (or different url if you changed it in `ibadmin.conf/apache` configuration).
 
 Go to this address and make an initial system configuration.
+
+# Database split configuration - experimental
+This feature was implemented as a proof-of-concept for all IBAdmin unbelievers. It was developed in one day of work and testing. The source code for this feature is available in the `split` branch. All the IBAdmin features should be supported but `ibadstatd` service which requires code redesign to support multiple databases.
+
+Now a `default` db alias in Django configuration file is an IBAdmin application database and 'bacula' db alias just points to Bacula Catalog. The standard installenv*.sh scripts create the required ibadmin database for you.
