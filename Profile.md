@@ -10,6 +10,11 @@ Here IBAdmin display a logged user profile.
 
 You can get information about your user type (check: [[Users]]), defined email, name and last successful login date. Here you can [[Edit Profile]] to change some personal information and password.
 
+### User resources
+Any user except Superuser! can display all resources he has access to.
+
+![Resources](http://bacula.com.pl/images/ibadmin/ibadmin63.png)
+
 ## UX configuration
 The profile associated with a user allows to manage some user preferences.
 
