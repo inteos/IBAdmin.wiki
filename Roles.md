@@ -14,6 +14,7 @@ The fresh IBAdmin installation or upgrade comes with a single predefined role a 
 2. Jobs
 * Can view jobs
 * Can view running job ststus
+
 More system roles can be defined during IBAdmin development.
 
 # Roles menu
