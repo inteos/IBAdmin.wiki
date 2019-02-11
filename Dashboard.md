@@ -1,5 +1,5 @@
 # IBAdmin
-![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png)
+![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin1.png#1)
 
 [[Running GUI]]
 
