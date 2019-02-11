@@ -24,56 +24,56 @@ You can group a number of permissions to create [[Roles]] assigned to end users.
 * Can download clients config file
 * Can create default job for a client
 ### Departments
-            ('view_departments', 'Can view departments'),
-            ('add_departments', 'Can add departments'),
-            ('change_departments', 'Can change departments'),
-            ('delete_departments', 'Can delete departments'),
-            ('add_members', 'Can add memebers'),
-            ('delete_members', 'Can delete members'),
+* Can view departments
+* Can add departments
+* Can change departments
+* Can delete departments
+* Can add members
+* Can delete members
 ### Jobs
-            ('view_jobs', 'Can view jobs'),
-            ('add_jobs', 'Can add files jobs'),
-            ('change_jobs', 'Can change jobs'),
-            ('advanced_jobs', 'Can change jobs advanced'),
-            ('delete_jobs', 'Can delete jobs'),
-            ('run_jobs', 'Can run jobs'),
-            ('restore_jobs', 'Can restore jobs'),
-            ('cancel_jobs', 'Can cancel running jobs'),
-            ('stop_jobs', 'Can stop running jobs'),
-            ('restart_jobs', 'Can restart failed jobs'),
-            ('comment_jobs', 'Can comment jobs'),
-            ('view_datalocation', 'Can view jobs data location'),
-            ('delete_jobid', 'Can delete jobs history'),
-            ('status_jobs', 'Can view running job status'),
+* Can view jobs
+* Can add files jobs
+* Can change jobs
+* Can change jobs advanced
+* Can delete jobs
+* Can run jobs
+* Can restore jobs
+* Can cancel running jobs
+* Can stop running jobs
+* Can restart failed jobs
+* Can comment jobs
+* Can view jobs data location
+* Can delete jobs history
+* Can view running job status
 ### Roles
-            ('view_roles', 'Can view roles'),
-            ('add_roles', 'Can add roles'),
-            ('change_roles', 'Can change roles'),
-            ('delete_roles', 'Can delete roles'),
+* Can view roles
+* Can add roles
+* Can change roles
+* Can delete roles
 ### Stats
-            ('view_backup_stats', 'Can view backup statistics'),
-            ('view_system_stats', 'Can view system statistics'),
-            ('view_daemons_stats', 'Can view daemons statistics'),
-            ('view_job_stats', 'Can view job statistics'),
+* Can view backup statistics
+* Can view system statistics
+* Can view daemons statistics
+* Can view job statistics
 ### Storages
-            ('view_storages', 'Can view storages'),
-            ('add_storages', 'Can add alias storages'),
-            ('change_storages', 'Can change alias storages'),
-            ('delete_storages', 'Can delete alias storages'),
-            ('status_storages', 'Can status storages'),
-            ('advanced_storages', 'Can change advanced properties'),
-            ('view_dedup', 'Can view dedup engine'),
-            ('dedup_vacuum', 'Can vacuum dedup engine'),
-            ('label_tapes', 'Can label tapes in tape library'),
-            ('view_volumes', 'Can view volumes'),
-            ('change_volumes', 'Can change volumes status'),
-            ('recycle_volumes', 'Can recycle volumes'),
-            ('delete_volumes', 'Can delete volumes'),
-            ('comment_volumes', 'Can comment volumes'),
-            ('view_volumelogs', 'Can view volume logs'),
+* Can view storages
+* Can add alias storages
+* Can change alias storages
+* Can delete alias storages
+* Can status storages
+* Can change advanced properties
+* Can view dedup engine
+* Can vacuum dedup engine
+* Can label tapes in tape library
+* Can view volumes
+* Can change volumes status
+* Can recycle volumes
+* Can delete volumes
+* Can comment volumes
+* Can view volume logs
 ### Users
-            ('view_users', 'Can view users'),
-            ('add_users', 'Can add users'),
-            ('change_users', 'Can change users'),
-            ('delete_users', 'Can delete users'),
-            ('suspend_users', 'Can suspend users'),
+* Can view users
+* Can add users
+* Can change users
+* Can delete users
+* Can suspend users
