@@ -26,32 +26,39 @@ IBAdmin is a new [Bacula Enterprise](http://www.bacula.com.pl/) administration G
 * Delete client configuration with all client's defined jobs and job history - background task
 * Initial default Backup client created during initialization - protected on delete
 ### Storage
-* Initial default Storage created during initialization - Disk based and Deduplication Storage available
-* Create and Edit additional local Storage (uses the same local bacula-sd component) - Disk based and Deduplication (if 
-not created already) Storage available
+* Initial default Storage created during initialization including:
+    * Disk based Storage
+    * Deduplication Storage - Bacula Enterprise / Inteos Backup only
+    * Tape library - autodetection
+* Create and Edit additional local Storage (uses the same local bacula-sd component):
+    * Disk based Storage
+    * Deduplication Storage - if not created already
+    * Tape library - autodetection
+    * Storage Alias to already defined storage
 * Storage online status with Devices view
 * Deduplication engine online status for Deduplication Storage
 * Storage configuration information and jobs history
 * Initial default Storage - protected on delete
-* If you define additional Storage you can switch default (protected) Storage to new Storage
+    * If you define additional Storage you can switch default (protected) Storage to new Storage
 ### Volumes
-* Most Bacula Enterprise Volumes management - open/close (Append/Used), recycle and delete - the same as Bacula, IBAdmin 
-delete volumes in catalog only, no volumes delete from filesystem
+* Most Bacula Enterprise Volumes management - open/close (Append/Used), recycle and delete
+    * IBAdmin deletes volumes in catalog only, no volumes delete from filesystem - the same as Bacula 
 * Volume information and stored jobs
 * Volume logs
 * Make a Volume comment at any time - the only Bacula application with this functionality
 ### Configuration management
 * IBAdmin stores all its managed configuration in database and uses transactions for changes
-* Pure Bacula configuration files could be extracted using dedicated ibadconf utility
+* Pure Bacula configuration files could be extracted using dedicated `ibadconf` utility
 * All standard configuration changes are made instantaneous - no need to reload Director every time you've made a change
-* Configuration changes of Storage require a Storage Daemon restart - Bacula Enterprise limitation
-* Configuration changes of Client address require Admin to populate new configuration file to client 
+* Storage configuration changes requires a Storage Daemon restart - Bacula Enterprise limitation
+* Client configuration changes requires Admin to populate new configuration file to client 
 ### Statistics
-* IBAdmin has a dedicated statistics collector daemon - ibadstatd
-* ibadstatd collect performance and statistics metrics in the following areas: Bacula, Catalog, Client, CPU, Disk, 
-Daemons, Filesystems, Memory and Network
-* All statistics are collected once a minute and backup client availability for offline clients once a number of defined 
-backup clients minutes
+* IBAdmin has a dedicated statistics collector daemon - `ibadstatd`
+* `ibadstatd` collect performance and statistics metrics in the following areas:
+    * Bacula and Catalog, 
+    * Client and Daemons availaility,
+    * CPU, Disk, Filesystems, Memory and Network
+* All statistics are collected once a minute and backup client availability for offline clients once a number of defined backup clients in minutes
 * All statics are stored in database for fast retrieval and aggregation
 * Available statistics areas: Backup, System, Daemons
 * Available statistics groups in Backup: Jobs, Volumes, Tapes, Sizes
