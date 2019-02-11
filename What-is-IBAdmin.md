@@ -16,9 +16,9 @@ IBAdmin is a new [Bacula Enterprise](http://www.bacula.com.pl/) administration G
 * Job statistics - size, time, average speed
 * Job restore
 * Delete Job configuration and history - background task
+* System Jobs protected on delete
 ### Client
-* Create and Edit Backup client configuration - 4 types of Backup clients available: Standalone, Cluster node, Cluster 
-service and Alias
+* Create and Edit Backup client configuration - 4 types of Backup clients available: [[Standalone|Defining-a-new-backup-Client#standalone]], [[Cluster node|Defining-a-new-backup-Client#cluster-node]], [[Cluster service|Defining-a-new-backup-Client#cluster-service]] and [[Alias|Defining-a-new-backup-Client#alias]]
 * Backup client configuration file generation (bacula-fd.conf) for standalone and cluster clients
 * Create a client default job with Backup client creation
 * Backup client configuration information, jobs defined and history
