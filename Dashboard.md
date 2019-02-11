@@ -6,7 +6,7 @@
 # Dashboard
 Dashboard is the main home page for IBAdmin application. Here you have a generic overview on your system, how it is running and what it is doing right now.
 
-![IBAdmin](http://bacula.com.pl/images/ibadmin/ibadmin56.png)
+![IBAdmin](http://bacula.com.pl/images/ibadmin/main-page.png)
 
 # Sidebar
 On the left size you have a menu sidebar which allow you to goes straight to every option available. Here you have a following menus:
